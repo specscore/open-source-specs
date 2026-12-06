@@ -1,13 +1,13 @@
 # Open Source Specs
 
-Unofficial SpecScore specifications for established open-source projects.
+Unofficial SpecsCore specifications for established open-source projects.
 
 This repository collects draft specifications for public projects so engineers,
-tool builders, and agents can inspect concrete examples of SpecScore applied to
+tool builders, and agents can inspect concrete examples of SpecsCore applied to
 real software. The specs are not upstream-maintainer endorsements unless a
 project explicitly says so.
 
-Specs in this repository use the [SpecScore](https://specscore.md) format.
+Specs in this repository use the [SpecsCore](https://specscore.md) format.
 
 For readers new to jq: jq is a command-line JSON processor and query language
 used to filter, transform, and format JSON data.

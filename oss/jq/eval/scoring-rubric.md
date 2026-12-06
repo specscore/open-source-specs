@@ -3,7 +3,7 @@
 This rubric is for evaluating a jq-like implementation against the draft MiniJQ
 specifications. It is not a benchmark leaderboard.
 
-Scores should be reported against [SpecScore acceptance criteria](https://specscore.md/feature-specification).
+Scores should be reported against [SpecsCore acceptance criteria](https://specscore.md/feature-specification).
 
 ## Pass Levels
 
