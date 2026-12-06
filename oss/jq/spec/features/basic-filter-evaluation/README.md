@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Basic Filter Evaluation
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/basic-filter-evaluation?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 
@@ -15,7 +15,7 @@ deterministic JSON values. This draft covers identity, object field lookup,
 array indexing and iteration, pipe composition, object construction, and a small
 set of builtins useful for a reimplementation benchmark.
 
-This document follows the [SpecScore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
 
 ## Problem
 

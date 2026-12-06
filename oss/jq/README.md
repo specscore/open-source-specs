@@ -1,6 +1,6 @@
 # MiniJQ Spec Package
 
-Unofficial SpecScore specifications for a MiniJQ subset, based on
+Unofficial SpecsCore specifications for a MiniJQ subset, based on
 [`itchyny/gojq`](https://github.com/itchyny/gojq), a pure Go implementation of
 jq.
 
@@ -10,7 +10,7 @@ transform, and format JSON data.
 This package is a draft reference artifact. It is not an official jq or gojq
 specification, and it does not imply endorsement by jq or gojq maintainers.
 
-The behavior docs use [SpecScore feature specifications](https://specscore.md/feature-specification)
+The behavior docs use [SpecsCore feature specifications](https://specscore.md/feature-specification)
 to keep requirements and acceptance checks traceable.
 
 ## Decision Direction
@@ -19,7 +19,7 @@ The target is a deliberately small jq subset, not the full jq language.
 
 Rationale:
 
-- full jq is too large for a first SpecScore benchmark;
+- full jq is too large for a first SpecsCore benchmark;
 - a MiniJQ subset can be specified completely enough for implementation;
 - the subset is still large enough to require a parser, AST, evaluator, tests,
   and error handling;
@@ -110,7 +110,7 @@ and its `eval`, `check`, and `version` subcommand specs.
 
 ```text
 Implement MiniJQ in Go from the MiniJQ specifications in this directory. The
-specifications are written in the SpecScore.md format.
+specifications are written in the SpecsCore.md format.
 
 Requirements:
 - Build both an importable library and a CLI.
@@ -146,7 +146,7 @@ object construction, `length`, `keys`, `has()`, `map()`, `select()`, and `type`.
 
 ```text
 Implement MiniJQ in Rust from the MiniJQ specifications in this directory. The
-specifications are written in the SpecScore.md format.
+specifications are written in the SpecsCore.md format.
 
 Requirements:
 - Build both an importable crate and a CLI.
@@ -184,7 +184,7 @@ object construction, `length`, `keys`, `has()`, `map()`, `select()`, and `type`.
 
 ```text
 Implement MiniJQ in Python from the MiniJQ specifications in this directory. The
-specifications are written in the SpecScore.md format.
+specifications are written in the SpecsCore.md format.
 
 Requirements:
 - Build both an importable package and a CLI.
@@ -220,7 +220,7 @@ object construction, `length`, `keys`, `has()`, `map()`, `select()`, and `type`.
 
 ```text
 Implement MiniJQ in TypeScript from the MiniJQ specifications in this directory.
-The specifications are written in the SpecScore.md format.
+The specifications are written in the SpecsCore.md format.
 
 Requirements:
 - Build both an importable npm package and a CLI.
@@ -256,7 +256,7 @@ object construction, `length`, `keys`, `has()`, `map()`, `select()`, and `type`.
 
 ```text
 Implement MiniJQ in C# from the MiniJQ specifications in this directory. The
-specifications are written in the SpecScore.md format.
+specifications are written in the SpecsCore.md format.
 
 Requirements:
 - Build both an importable .NET library and a CLI.

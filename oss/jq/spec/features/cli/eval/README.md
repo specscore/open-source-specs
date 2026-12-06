@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Eval Subcommand
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 
@@ -13,7 +13,7 @@ status: Draft
 `minijq eval` evaluates one MiniJQ query against JSON input and writes the query
 results. It is the main command used by acceptance tests.
 
-This document follows the [SpecScore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
 
 ## Problem
 

@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Input and Output Modes
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 
@@ -14,7 +14,7 @@ The gojq command reads JSON input, evaluates a query, and writes one output per
 emitted result. This draft covers standard JSON input, null input mode, compact
 JSON output, raw string output, and invalid JSON reporting.
 
-This document follows the [SpecScore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
 
 ## Problem
 

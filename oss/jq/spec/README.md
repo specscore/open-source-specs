@@ -4,9 +4,9 @@ status: Draft
 ---
 # MiniJQ Spec
 
-SpecScore feature tree for the MiniJQ draft package.
+SpecsCore feature tree for the MiniJQ draft package.
 
-This tree follows the [SpecScore specification format](https://specscore.md/specification).
+This tree follows the [SpecsCore specification format](https://specscore.md/specification).
 
 | Feature | Description |
 |---|---|
