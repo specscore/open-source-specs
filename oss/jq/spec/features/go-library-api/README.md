@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Go Library API
 
-> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/go-library-api?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/go-library-api?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/go-library-api?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/go-library-api?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/go-library-api?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/go-library-api?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/go-library-api?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/go-library-api?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 

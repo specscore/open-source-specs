@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Eval Subcommand
 
-> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/cli/eval?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/cli/eval?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/cli/eval?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/cli/eval?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/cli/eval?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 

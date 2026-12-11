@@ -4,7 +4,7 @@ status: Draft
 ---
 # Feature: Input and Output Modes
 
-> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/spec/features/input-and-output-modes?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/input-and-output-modes?op=explore) | [Edit](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/input-and-output-modes?op=edit) | [Ask question](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/input-and-output-modes?op=ask) | [Request change](https://specscore.studio/app/github.com/specscore/open-source-specs/oss/jq/spec/features/input-and-output-modes?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 
