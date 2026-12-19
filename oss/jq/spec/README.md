@@ -1,12 +1,12 @@
 ---
-format: https://specscore.md/specification
+format: https://specscore.org/specification
 status: Draft
 ---
 # MiniJQ Spec
 
 SpecsCore feature tree for the MiniJQ draft package.
 
-This tree follows the [SpecsCore specification format](https://specscore.md/specification).
+This tree follows the [SpecsCore specification format](https://specscore.org/specification).
 
 | Feature | Description |
 |---|---|

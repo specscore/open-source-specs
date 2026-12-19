@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Input and Output Modes
@@ -14,7 +14,7 @@ The gojq command reads JSON input, evaluates a query, and writes one output per
 emitted result. This draft covers standard JSON input, null input mode, compact
 JSON output, raw string output, and invalid JSON reporting.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -102,4 +102,4 @@ string, the command MUST write the string contents without JSON string quotes.
 - Which exit-code values should be locked in this draft, if any?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

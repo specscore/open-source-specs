@@ -3,7 +3,7 @@
 These checks map concrete examples to the draft SpecsCore AC IDs under
 [`../spec/features/`](../spec/features/).
 
-The AC IDs come from [SpecsCore feature specifications](https://specscore.md/feature-specification).
+The AC IDs come from [SpecsCore feature specifications](https://specscore.org/feature-specification).
 
 The command examples assume a `gojq` binary built from
 [`itchyny/gojq`](https://github.com/itchyny/gojq).

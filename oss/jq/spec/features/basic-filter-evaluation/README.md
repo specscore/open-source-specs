@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Basic Filter Evaluation
@@ -15,7 +15,7 @@ deterministic JSON values. This draft covers identity, object field lookup,
 array indexing and iteration, pipe composition, object construction, and a small
 set of builtins useful for a reimplementation benchmark.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -176,4 +176,4 @@ value as a string.
   feature once the first benchmark harness exists?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

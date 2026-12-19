@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: CLI
@@ -14,7 +14,7 @@ The MiniJQ CLI exposes the importable evaluator through a small command surface:
 `eval` for running a query, `check` for validating query syntax, and `version`
 for reporting build identity.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -121,4 +121,4 @@ subcommand contract.
   subcommands only?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

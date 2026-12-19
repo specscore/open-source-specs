@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Check Subcommand
@@ -13,7 +13,7 @@ status: Draft
 `minijq check` validates whether a query is accepted by the documented MiniJQ
 subset without reading JSON input or evaluating results.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -74,4 +74,4 @@ exit `2` and write a useful query error to stderr.
   silent for shell scripting?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
