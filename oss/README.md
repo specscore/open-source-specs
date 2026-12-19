@@ -2,7 +2,7 @@
 
 Draft SpecsCore specifications for open-source projects.
 
-Each package uses [SpecsCore](https://specscore.md) to describe behavior as
+Each package uses [SpecsCore](https://specscore.org) to describe behavior as
 reviewable requirements and acceptance criteria.
 
 | Project | Spec package | Source project | Status |

@@ -10,7 +10,7 @@ transform, and format JSON data.
 This package is a draft reference artifact. It is not an official jq or gojq
 specification, and it does not imply endorsement by jq or gojq maintainers.
 
-The behavior docs use [SpecsCore feature specifications](https://specscore.md/feature-specification)
+The behavior docs use [SpecsCore feature specifications](https://specscore.org/feature-specification)
 to keep requirements and acceptance checks traceable.
 
 ## Decision Direction

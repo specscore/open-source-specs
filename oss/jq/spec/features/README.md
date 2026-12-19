@@ -1,9 +1,9 @@
 ---
-format: https://specscore.md/features-index-specification
+format: https://specscore.org/features-index-specification
 ---
 # MiniJQ Features
 
-This index follows the [SpecsCore features index specification](https://specscore.md/features-index-specification).
+This index follows the [SpecsCore features index specification](https://specscore.org/features-index-specification).
 
 | Feature | Description |
 |---|---|
@@ -17,4 +17,4 @@ This index follows the [SpecsCore features index specification](https://specscor
 None at this time.
 
 ---
-*This document follows the https://specscore.md/features-index-specification*
+*This document follows the https://specscore.org/features-index-specification*

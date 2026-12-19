@@ -7,7 +7,7 @@ tool builders, and agents can inspect concrete examples of SpecsCore applied to
 real software. The specs are not upstream-maintainer endorsements unless a
 project explicitly says so.
 
-Specs in this repository use the [SpecsCore](https://specscore.md) format.
+Specs in this repository use the [SpecsCore](https://specscore.org) format.
 
 For readers new to jq: jq is a command-line JSON processor and query language
 used to filter, transform, and format JSON data.

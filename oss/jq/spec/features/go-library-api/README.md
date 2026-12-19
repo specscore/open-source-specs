@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Go Library API
@@ -14,7 +14,7 @@ gojq can be embedded as a Go library. This draft specifies the small public API
 surface needed to parse a query, compile it, run it against decoded JSON-shaped
 Go values, and consume emitted results or errors.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -114,4 +114,4 @@ value for `$x`
   later performance/safety feature?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

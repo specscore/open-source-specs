@@ -3,7 +3,7 @@
 This draft benchmark uses a MiniJQ subset as a small but non-trivial target for
 SpecsCore-based specification and implementation.
 
-The benchmark input is a [SpecsCore](https://specscore.md) specification tree
+The benchmark input is a [SpecsCore](https://specscore.org) specification tree
 with acceptance checks.
 
 ## Decision

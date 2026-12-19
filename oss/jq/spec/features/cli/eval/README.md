@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Eval Subcommand
@@ -13,7 +13,7 @@ status: Draft
 `minijq eval` evaluates one MiniJQ query against JSON input and writes the query
 results. It is the main command used by acceptance tests.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -106,4 +106,4 @@ error to stderr.
   file plus stdin enough for the initial public tests?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

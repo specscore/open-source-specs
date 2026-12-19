@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 # Feature: Version Subcommand
@@ -13,7 +13,7 @@ status: Draft
 `minijq version`, `minijq --version`, and `minijq -v` report implementation
 version information. The subcommand is for humans; the flags are for scripts.
 
-This document follows the [SpecsCore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecsCore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -69,4 +69,4 @@ be `dev`.
   `<language>-dev`, or is plain `dev` sufficient before releases exist?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
